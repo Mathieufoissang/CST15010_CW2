@@ -1,32 +1,35 @@
-# Upload ONLY the project files. Everything else is ignored.
+# Keep the repository focused on the finished Week 12 app.
 *
-
 !.gitignore
 !README.md
-!requirements.txt
-!main.py
-!fetch_data.py
-!load_data.py
-!auth.py
+!Week 12 - Intelligence and Deployment/
+Week 12 - Intelligence and Deployment/*
+!Week 12 - Intelligence and Deployment/DEMO/
+Week 12 - Intelligence and Deployment/DEMO/*
+!Week 12 - Intelligence and Deployment/DEMO/project/
+Week 12 - Intelligence and Deployment/DEMO/project/*
+!Week 12 - Intelligence and Deployment/DEMO/project/.gitignore
+!Week 12 - Intelligence and Deployment/DEMO/project/.streamlit/
+!Week 12 - Intelligence and Deployment/DEMO/project/.streamlit/secrets.toml.example
+!Week 12 - Intelligence and Deployment/DEMO/project/DATA/
+!Week 12 - Intelligence and Deployment/DEMO/project/DATA/raw.csv
+!Week 12 - Intelligence and Deployment/DEMO/project/app_model/
+!Week 12 - Intelligence and Deployment/DEMO/project/app_model/*.py
+!Week 12 - Intelligence and Deployment/DEMO/project/pages/
+!Week 12 - Intelligence and Deployment/DEMO/project/pages/*.py
+!Week 12 - Intelligence and Deployment/DEMO/project/tests/
+!Week 12 - Intelligence and Deployment/DEMO/project/tests/*.py
+!Week 12 - Intelligence and Deployment/DEMO/project/*.py
+!Week 12 - Intelligence and Deployment/DEMO/project/README.md
+!Week 12 - Intelligence and Deployment/DEMO/project/requirements.txt
 
-!DATA/
-!DATA/raw.csv
-
-!app_model/
-!app_model/*.py
-
-!pages/
-!pages/*.py
-
-!tests/
-!tests/*.py
-
-!.streamlit/
-!.streamlit/secrets.toml.example
-
-# Never commit these
+# Never commit generated files, databases or secrets.
 __pycache__/
 *.pyc
+*.db
+*.env
 .venv/
-.streamlit/secrets.toml
+.pytest_cache/
+secrets.toml
+users.txt
 .DS_Store
