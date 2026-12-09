@@ -1,0 +1,12 @@
+requests
+pandas
+bcrypt
+streamlit
+openai
+pytest
+kagglehub
+numpy
+matplotlib
+ipykernel
+nbclient
+nbformat

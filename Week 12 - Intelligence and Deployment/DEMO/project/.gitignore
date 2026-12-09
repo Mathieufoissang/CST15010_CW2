@@ -1,0 +1,7 @@
+*.db
+*.env
+.env
+.streamlit/secrets.toml
+__pycache__/
+.pytest_cache/
+users.txt
