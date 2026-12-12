@@ -1,35 +1,13 @@
-# Keep the repository focused on the finished Week 12 app.
-*
-!.gitignore
-!README.md
-!Week 12 - Intelligence and Deployment/
-Week 12 - Intelligence and Deployment/*
-!Week 12 - Intelligence and Deployment/DEMO/
-Week 12 - Intelligence and Deployment/DEMO/*
-!Week 12 - Intelligence and Deployment/DEMO/project/
-Week 12 - Intelligence and Deployment/DEMO/project/*
-!Week 12 - Intelligence and Deployment/DEMO/project/.gitignore
-!Week 12 - Intelligence and Deployment/DEMO/project/.streamlit/
-!Week 12 - Intelligence and Deployment/DEMO/project/.streamlit/secrets.toml.example
-!Week 12 - Intelligence and Deployment/DEMO/project/DATA/
-!Week 12 - Intelligence and Deployment/DEMO/project/DATA/raw.csv
-!Week 12 - Intelligence and Deployment/DEMO/project/app_model/
-!Week 12 - Intelligence and Deployment/DEMO/project/app_model/*.py
-!Week 12 - Intelligence and Deployment/DEMO/project/pages/
-!Week 12 - Intelligence and Deployment/DEMO/project/pages/*.py
-!Week 12 - Intelligence and Deployment/DEMO/project/tests/
-!Week 12 - Intelligence and Deployment/DEMO/project/tests/*.py
-!Week 12 - Intelligence and Deployment/DEMO/project/*.py
-!Week 12 - Intelligence and Deployment/DEMO/project/README.md
-!Week 12 - Intelligence and Deployment/DEMO/project/requirements.txt
-
-# Never commit generated files, databases or secrets.
+.venv/
 __pycache__/
-*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+.env
+DATA/app.db
+DATA/users.txt
+.streamlit/secrets.toml
+practice/
 *.db
 *.env
-.venv/
-.pytest_cache/
-secrets.toml
 users.txt
-.DS_Store
